@@ -361,7 +361,7 @@ MIT
 
 ## 👨‍💻 Autor
 
-Desarrollador Fullstack Senior
+Ing. Héctor A. Díaz Marcano
 
 ---
 
