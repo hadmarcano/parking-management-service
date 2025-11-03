@@ -54,6 +54,7 @@ export class FloorEntity {
   parkingMap: ParkingMapEntity;
 
   @OneToMany(() => SlotEntity, (slot) => slot.floor, {
+    eager: true,
     cascade: true,
   })
   slots: SlotEntity[];

@@ -51,7 +51,7 @@ export class FloorSlotController {
       parkingMapId: parkingId,
       floorId: floorId,
     };
-    console.log(slotData);
+    // console.log(slotData);
     const slot = await this.slotManagementService.create(slotData);
     return {
       success: true,
